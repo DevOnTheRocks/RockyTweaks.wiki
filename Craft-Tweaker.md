@@ -1,4 +1,6 @@
 # CraftTweaker 
+- [Anvil Recipes](#anvil-recipes)
+- [Merchant Trades](#merchant-trades)
 
 ## Anvil Recipes
 
@@ -6,6 +8,7 @@
 `mods.rockycore.Anvil.addRecipe(left-input, right-input, output, exp-cost);`
 
 ### Example Usage
+_**Single**_
 ```java
 import mods.rockycore.Anvil;
 
@@ -16,7 +19,9 @@ Anvil.addRecipe(<minecraft:book>, <minecraft:quartz> * 8, <minecraft:enchanted_b
 Anvil.addRecipe(<minecraft:book>, <minecraft:quartz> * 16, <minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 2 as short, id: 16 as short}]}), 15);
 // 1 Book + 32 Quartz + 36 levels = Sharpness III
 Anvil.addRecipe(<minecraft:book>, <minecraft:quartz> * 32, <minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 3 as short, id: 16 as short}]}), 36);
-
+```
+_**Multiple**_
+```java
 // Creates multiple anvil recipes that JEI cycles through the possible options
 // Add the above recipes in a single recipe group
 Anvil.addRecipes(<minecraft:book>,
