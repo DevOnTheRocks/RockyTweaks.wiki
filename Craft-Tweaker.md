@@ -2,6 +2,9 @@
 
 ## Anvil Recipes
 
+### Syntax
+`mods.rockycore.Anvil.addRecipe(left-input, right-input, output, exp-cost);`
+
 ### Example Usage
 ```java
 import mods.rockycore.Anvil;
@@ -37,3 +40,23 @@ Anvil.addRecipes(<minecraft:book>,
 [![https://gyazo.com/90b18908e54b05b9dbbe9ce347ed0270](https://i.gyazo.com/90b18908e54b05b9dbbe9ce347ed0270.png)](https://gyazo.com/90b18908e54b05b9dbbe9ce347ed0270)
 
 [![https://gyazo.com/09f2fef0b99dea096e73debcdf997167](https://i.gyazo.com/09f2fef0b99dea096e73debcdf997167.gif)](https://gyazo.com/09f2fef0b99dea096e73debcdf997167)
+
+## Merchant Trades
+
+### Syntax
+`mods.rockycore.Merchant.addTrade(profession, career, left-input, right-input, output, level);`
+
+### Commands
+- `/ct merchant professions` - outputs a log of valid merchant professions
+- `/ct merchant careers [profession]` - outputs a log of valid careers for all or the specified profession
+
+### Example Usage
+```java
+import mods.rockycore.Merchant;
+
+Merchant.addTrade("minecraft:nitwit", "nitwit", <minecraft:emerald>, <minecraft:diamond>, <minecraft:cobblestone>, 1);
+Merchant.addTrade("minecraft:priest", "cleric", <minecraft:diamond>, <minecraft:stone>, 1);
+```
+
+[![https://gyazo.com/515a81c7d25e8595aaa61194ac9522fd](https://i.gyazo.com/515a81c7d25e8595aaa61194ac9522fd.png)](https://gyazo.com/515a81c7d25e8595aaa61194ac9522fd)
+[![https://gyazo.com/cd560d7317cc78d649b2edaf49983ecc](https://i.gyazo.com/cd560d7317cc78d649b2edaf49983ecc.png)](https://gyazo.com/cd560d7317cc78d649b2edaf49983ecc)
