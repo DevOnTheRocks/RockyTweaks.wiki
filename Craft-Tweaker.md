@@ -9,7 +9,7 @@
 
 ### Example Usage
 _**Single**_
-```java
+```apache
 import mods.rockycore.Anvil;
 
 // Creates individual anvil recipes that a displayed separately in JEI
@@ -21,7 +21,7 @@ Anvil.addRecipe(<minecraft:book>, <minecraft:quartz> * 16, <minecraft:enchanted_
 Anvil.addRecipe(<minecraft:book>, <minecraft:quartz> * 32, <minecraft:enchanted_book>.withTag({StoredEnchantments: [{lvl: 3 as short, id: 16 as short}]}), 36);
 ```
 _**Multiple**_
-```java
+```apache
 // Creates multiple anvil recipes that JEI cycles through the possible options
 // Add the above recipes in a single recipe group
 Anvil.addRecipes(<minecraft:book>,
@@ -56,7 +56,7 @@ Anvil.addRecipes(<minecraft:book>,
 - `/ct merchant careers [profession]` - outputs a log of valid careers for all or the specified profession
 
 ### Example Usage
-```java
+```apache
 import mods.rockycore.Merchant;
 
 Merchant.addTrade("minecraft:nitwit", "nitwit", <minecraft:emerald>, <minecraft:diamond>, <minecraft:cobblestone>, 1);
