@@ -5,12 +5,12 @@
 ## Anvil Recipes
 
 ### Syntax
-`mods.rockycore.Anvil.addRecipe(left-input, right-input, output, exp-cost);`
+`mods.rockytweaks.Anvil.addRecipe(left-input, right-input, output, exp-cost);`
 
 ### Example Usage
 _**Single**_
 ```apache
-import mods.rockycore.Anvil;
+import mods.rockytweaks.Anvil;
 
 // Creates individual anvil recipes that a displayed separately in JEI
 // Adds a recipe to the anvil requiring 1 Book, 8 Quartz and 5 levels to make a Sharpness I enchanted book
@@ -49,7 +49,7 @@ Anvil.addRecipes(<minecraft:book>,
 ## Merchant Trades
 
 ### Syntax
-`mods.rockycore.Merchant.addTrade(profession, career, left-input, right-input, output, level);`
+`mods.rockytweaks.Merchant.addTrade(profession, career, left-input, right-input, output, level);`
 
 ### Commands
 - `/ct merchant professions` - outputs a log of valid merchant professions
@@ -57,7 +57,7 @@ Anvil.addRecipes(<minecraft:book>,
 
 ### Example Usage
 ```apache
-import mods.rockycore.Merchant;
+import mods.rockytweaks.Merchant;
 
 Merchant.addTrade("minecraft:nitwit", "nitwit", <minecraft:emerald>, <minecraft:diamond>, <minecraft:cobblestone>, 1);
 Merchant.addTrade("minecraft:priest", "cleric", <minecraft:diamond>, <minecraft:stone>, 1);
